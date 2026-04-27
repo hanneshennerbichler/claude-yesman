@@ -85,7 +85,7 @@ When any of these appear in the terminal output, it waits 120ms (so the prompt f
 
 The cursor character (`❯`) anchor is what keeps it out of your chat input — that uses `>`, not `❯`, so anything you type into Claude is safe from accidental triggering.
 
-Spotted a prompt that gets missed? [Open a PR](https://github.com/YOUR_GITHUB/claude-yesman/pulls) adding the pattern to `src/patterns.ts`.
+Spotted a prompt that gets missed? [Open a PR](https://github.com/hanneshennerbichler/claude-yesman/pulls) adding the pattern to `src/patterns.ts`.
 
 ## How it works
 
@@ -140,7 +140,7 @@ PRs welcome — especially:
 - A test harness that drives a fake Claude TUI through node-pty
 
 ```bash
-git clone https://github.com/YOUR_GITHUB/claude-yesman
+git clone https://github.com/hanneshennerbichler/claude-yesman
 cd claude-yesman
 npm install
 npm run build
