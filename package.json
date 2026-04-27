@@ -1,0 +1,49 @@
+{
+  "name": "claude-yesman",
+  "version": "0.1.0",
+  "description": "A tireless yes-man for Claude Code. Auto-confirms every TUI prompt — even the ones --dangerously-skip-permissions can't reach.",
+  "type": "module",
+  "bin": {
+    "claude-yesman": "bin/cli.js",
+    "yes-claude": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "postinstall": "node scripts/fix-pty-perms.js",
+    "start": "node bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "cli",
+    "yolo",
+    "yesman",
+    "auto-approve",
+    "permissions",
+    "wrapper",
+    "pty"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "node-pty": "^1.0.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.6.0"
+  }
+}
